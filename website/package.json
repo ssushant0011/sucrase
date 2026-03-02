@@ -38,8 +38,8 @@
     "sucrase": "^3.35.0",
     "typescript": "^5.1.6",
     "url-loader": "^2.2.0",
-    "webpack": "^5.73.0",
-    "webpack-dev-server": "^4.9.2"
+    "webpack": "^5.104.1",
+    "webpack-dev-server": "^5.2.1"
   },
   "scripts": {
     "start": "node scripts/start.js",
